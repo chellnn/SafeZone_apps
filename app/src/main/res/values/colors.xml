@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna standar Android default -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ============================================================== -->
+    <!-- DEFINISI WARNA KHUSUS APLIKASI EDUCARE (New Palette) -->
+    <!-- ============================================================== -->
+
+    <!-- 1. Warna Utama (Primary Brand Color - Deep Blue) -->
+    <color name="color_primary">#3A4EFB</color>
+
+    <!-- 2. Warna Primary Variant (Digunakan sebagai Status Bar / Dark Accent) -->
+    <color name="color_primary_dark">#252943</color>
+
+    <!-- 3. Warna Accent/Secondary (Neon Yellow/Lime Green untuk Highlight) -->
+    <color name="color_accent">#E3FF3B</color>
+
+    <!-- 4. Warna Background (Sangat Terang/Light Gray) - KODE DIPERBAIKI -->
+    <color name="color_background_light">#DEEDEF</color>
+
+    <!-- 5. Warna Dark Text/Icons (Navy) -->
+    <color name="color_text_dark">#252943</color>
+
+    <!-- 6. Warna Light Blue (untuk Card atau Background Motivasi) -->
+    <color name="color_blue_light">#33A4FA</color>
+
+    <!-- Default Text Colors -->
+    <color name="black">#FF000000</color>
+    <color name="text_secondary">#566573</color>
+
+</resources>
